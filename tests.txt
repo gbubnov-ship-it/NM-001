@@ -1,0 +1,7 @@
+Exponent pairs: 64
+All predicted length-8 paths: 135872
+Numerical prefix checks: 1086976 max scaled residual: 1.7515E-180
+Exact integer extensions tested with pruning: 53573
+N(0)..N(12): [1, 2, 5, 13, 35, 96, 267, 750, 2123, 6046, 17303, 49721, 143365]
+N(20): 741365049
+Boundary counterexamples: OK
